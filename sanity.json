@@ -1,0 +1,11 @@
+{
+  "api": {
+    "projectId": "pcvr4mby",
+    "dataset": "production"
+  },
+  "projectId": "pcvr4mby",
+  "dataset": "production",
+  "studio": {
+    "hostname": "lanhai-studio"
+  }
+}
